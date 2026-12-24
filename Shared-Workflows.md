@@ -7,7 +7,8 @@
 This repository has no `.github/workflows/` directory, so it defines no reusable
 workflows and no composite actions, and it runs no CI of its own. Every
 ReportMate repository owns its complete CI and release configuration. If you are
-tracing a build, look in that repository's own `.github/workflows/`, not here.
+tracing a build, look in that repository's own `.github/workflows/`, not here
+(the Azure Terraform module keeps its pipelines in `pipelines/`).
 
 An important distinction: unlike `CONTRIBUTING.md` and issue templates, workflows
 in an org `.github` repository are **never inherited automatically**. Nothing runs
@@ -37,8 +38,8 @@ Python, TypeScript, Swift, C#, Rust, HCL, and Docker:
 | Candidate | Why it would fit |
 |---|---|
 | A CLA or DCO check | `CONTRIBUTING.md` requires a `Signed-off-by` line on every commit, and nothing currently enforces it |
-| A stale-issue or stale-PR sweeper | Uniform triage across ten repositories |
-| A dependency-review or vulnerability-scan job | One policy rather than ten |
+| A stale-issue or stale-PR sweeper | Uniform triage across twelve repositories |
+| A dependency-review or vulnerability-scan job | One policy rather than twelve |
 | A release-notes or changelog job | Consistent release formatting across repos with very different toolchains |
 | A shared linter for Markdown or YAML | The parts of the codebase that look alike everywhere |
 

@@ -15,12 +15,16 @@ start at one of the repos in the table below.
 | `profile/README.md` | The org profile shown at github.com/reportmate |
 | `CONTRIBUTING.md` | Org-wide contribution guide, inherited by every repo |
 | `CLA.md` | The Contributor License Agreement referenced by the guide |
-| `reportmate_dashboard.png`, `reportmate_device.png`, `reportmate_devices.png`, `reportmate_installs.png` | Product screenshots stored at the repo root |
+| `profile/reportmate_*.png` | Product screenshots |
+| `profile/live_demo_button.svg` | The demo button on the profile |
+| `branding/` | Shared logos, mark, social card and app icon source; link these files instead of copying them |
+| `architecture/shared-application-layer.md` | Proposal for a shared application layer across repositories, tracked in [issue #11](https://github.com/reportmate/.github/issues/11) |
+| `wiki/README.md` | Index of component docs |
+| `.gitignore` | Ignore rules |
 
-That is the whole repository. In particular there are **no issue templates, no
-pull request template, and no shared workflows** — see
-[[Issue-and-PR-Templates]] and [[Shared-Workflows]] for what that means in
-practice and what could live there.
+There are **no issue templates, no pull request template, and no shared
+workflows** — see [[Issue-and-PR-Templates]] and [[Shared-Workflows]] for what
+that means in practice and what could live there.
 
 ## Pages in this wiki
 
@@ -39,6 +43,8 @@ practice and what could live there.
 | [reportmate-app-web](https://github.com/reportmate/reportmate-app-web) | Next.js dashboard |
 | [reportmate-client-win](https://github.com/reportmate/reportmate-client-win) | Windows agent (C# / .NET) |
 | [reportmate-client-mac](https://github.com/reportmate/reportmate-client-mac) | macOS agent |
+| [reportmate-app-swift](https://github.com/reportmate/reportmate-app-swift) | ReportMate for Mac (SwiftUI) |
+| [reportmate-app-csharp](https://github.com/reportmate/reportmate-app-csharp) | ReportMate for Windows (WPF) |
 | [reportmate-cli](https://github.com/reportmate/reportmate-cli) | Cross-platform admin CLI |
 | [reportmate-mcp](https://github.com/reportmate/reportmate-mcp) | MCP server exposing the fleet to AI agents |
 | [terraform-azurerm-reportmate](https://github.com/reportmate/terraform-azurerm-reportmate) | Azure deployment module |

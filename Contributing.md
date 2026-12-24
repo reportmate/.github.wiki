@@ -13,17 +13,17 @@ ReportMate is split-licensed:
 
 | Component | License |
 |---|---|
-| Server — the API and the web dashboard | AGPL-3.0 |
-| Clients (macOS and Windows), the CLI, the Terraform modules, deployment tooling | MIT |
+| Server (API, web dashboard), the CLI and the MCP server | AGPL-3.0 |
+| Endpoint agents, native apps, Terraform modules, deployment tooling | MIT |
 
 A separate commercial license is offered for organizations whose policies do not
 permit AGPL. `CONTRIBUTING.md` states plainly that offering that commercial
 option is part of how the project sustains itself, and that this is why
 contributions are accepted under the CLA.
 
-Always confirm a specific repository's license against its own `LICENSE` file —
-the summaries in this repository and on the org profile do not currently agree
-about the CLI.
+Always confirm a specific repository's license against its own `LICENSE` file.
+`CONTRIBUTING.md` lists the CLI among the MIT components, but the `LICENSE` in
+`reportmate-cli` is AGPL-3.0.
 
 ## Contributor License Agreement
 
@@ -76,7 +76,7 @@ repository's `README.md` and wiki for how to run them.
 ## Where to ask
 
 Use the issue tracker of the repository the question is about, not this one.
-Issues here are only for the org profile and the shared community health files.
-There is no `SUPPORT.md` or `SECURITY.md` published at the time of writing; if
-you have a security concern, ask about a private channel before posting details
-in a public issue.
+Issues here are for the org profile, the shared community health files and
+cross-repository design tracking. There is no `SUPPORT.md` or `SECURITY.md`
+published here. Report security issues privately with "Report a vulnerability" on
+the affected repository's Security tab.

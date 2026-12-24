@@ -12,11 +12,16 @@ The profile is a single Markdown page with these sections, in order:
 
 | Section | Content |
 |---|---|
-| Header | Name, tagline, a two-sentence summary, and links to the website, the live demo, and the API docs |
-| Hero image | The dashboard screenshot |
-| What it does | How collection works and six bullets: cross-platform, ten modules, real-time dashboard, REST API, multi-cloud, agentic |
-| Architecture | The Collection → Transmission → Ingestion → Storage → Display pipeline as an ASCII diagram in a fenced block |
-| Repositories | Four tables — Server, Endpoint agents, Tooling, Deployment, Project — each listing repo, stack, license, and a one-line description |
+| Header | Name, tagline, a short summary, a demo button, and links to the website, the API docs and the OpenAPI spec |
+| Hero image and screenshots | The dashboard screenshot, then three screenshots in a table: device list, device detail, installs |
+| What it does | How collection works and seven bullets: cross-platform, ten modules, real-time dashboard, native apps, REST API, command line, multi-cloud |
+| Architecture | The Collection → Transmission → Ingestion → Storage → Display pipeline as a Mermaid flowchart |
+| The command line | `reportmateutil`, with sample commands |
+| Quick start | Running the stack with Docker Compose, and where to go for production |
+| Repositories | One table with Server, Agent, App, Tooling, Deploy and Project rows, each listing repo, stack, license, and a one-line description |
+| Project documentation | Links to the repository wiki index and the shared application layer proposal |
+| Releases and signing | What public repositories build, and where signing happens |
+| Part of a bigger toolkit | BootstrapMate, Munki and Cimian |
 | Open core | The license split and the self-host / managed choice |
 | Contributing | Links to `CONTRIBUTING.md` and `CLA.md` in this repository |
 
@@ -31,24 +36,23 @@ repository, not from a file in this repo. That is deliberate: it keeps one copy
 of the screenshot, in the repo that already publishes it. It also means the
 profile breaks if that file is renamed or the website repo becomes private.
 
-The four PNGs at the root of this repository — `reportmate_dashboard.png`,
-`reportmate_device.png`, `reportmate_devices.png`, `reportmate_installs.png` —
-are not referenced by `profile/README.md` as it stands. They are available if you
-want the profile to be self-contained.
+`profile/` holds four PNGs. The profile shows `reportmate_devices.png`,
+`reportmate_device.png` and `reportmate_installs.png`;
+`reportmate_dashboard.png` is unused.
 
 ## Editing it
 
 1. Edit `profile/README.md` and open a pull request as you would anywhere else.
 2. The change is live on the org page as soon as it merges to the default
    branch; there is no build step.
-3. Keep the repository tables in step with reality — repo name, stack, and
+3. Keep the repository table in step with reality — repo name, stack, and
    license — since this page is where most people first learn what each repo is
    for. Verify a license claim against the `LICENSE` file in the repo itself
    rather than against the table.
 
 ## Consistency to watch
 
-The Tooling table on the profile and the license summary in `CONTRIBUTING.md` do
+The repository table on the profile and the license summary in `CONTRIBUTING.md` do
 not describe the CLI the same way: the profile lists `reportmate-cli` as
 AGPL-3.0, while the contribution guide groups the CLI with the MIT-licensed
 components. Where they disagree, the `LICENSE` file in that repository is

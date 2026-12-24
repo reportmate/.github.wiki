@@ -44,9 +44,8 @@ it from the issue and pull request flows of every ReportMate repo that has no
 reachable because `CONTRIBUTING.md` links to it.
 
 There is no `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, or `FUNDING.yml`
-in this repository. If you need a private channel to report a security issue, ask
-in the relevant repository before posting details publicly — there is no
-published policy at the time of writing.
+in this repository. Report security issues privately with "Report a
+vulnerability" on the affected repository's Security tab.
 
 ## Adding templates
 
