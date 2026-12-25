@@ -14,7 +14,7 @@ ReportMate is split-licensed:
 | Component | License |
 |---|---|
 | Server (API, web dashboard), the CLI and the MCP server | AGPL-3.0 |
-| Endpoint agents, native apps, Terraform modules, deployment tooling | MIT |
+| Endpoint agents, native apps, the website, Terraform modules, deployment tooling | MIT |
 
 A separate commercial license is offered for organizations whose policies do not
 permit AGPL. `CONTRIBUTING.md` states plainly that offering that commercial
@@ -22,8 +22,6 @@ option is part of how the project sustains itself, and that this is why
 contributions are accepted under the CLA.
 
 Always confirm a specific repository's license against its own `LICENSE` file.
-`CONTRIBUTING.md` lists the CLI among the MIT components, but the `LICENSE` in
-`reportmate-cli` is AGPL-3.0.
 
 ## Contributor License Agreement
 

@@ -49,11 +49,3 @@ profile breaks if that file is renamed or the website repo becomes private.
    license — since this page is where most people first learn what each repo is
    for. Verify a license claim against the `LICENSE` file in the repo itself
    rather than against the table.
-
-## Consistency to watch
-
-The repository table on the profile and the license summary in `CONTRIBUTING.md` do
-not describe the CLI the same way: the profile lists `reportmate-cli` as
-AGPL-3.0, while the contribution guide groups the CLI with the MIT-licensed
-components. Where they disagree, the `LICENSE` file in that repository is
-authoritative — and whichever is wrong here is worth a pull request.
